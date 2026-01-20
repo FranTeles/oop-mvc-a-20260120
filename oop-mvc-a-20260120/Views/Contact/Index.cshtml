@@ -1,0 +1,25 @@
+﻿@model ContactFormModel
+<h1>Create and submit a contact</h1>
+
+<form asp-action="submit" method="POST">
+
+    <div>
+        <label asp-for="Name"></label><br />
+        <input asp-for="Name" />
+    </div>
+
+    <div>
+        <label asp-for="Email"></label><br />
+        <input asp-for="Email" />
+    </div>
+        
+    <div>
+        <label asp-for="Message"></label><br />
+        <input asp-for="Message" />
+    </div>
+
+    <br />
+    <button type="submit">Send</button>
+
+</form>
+
